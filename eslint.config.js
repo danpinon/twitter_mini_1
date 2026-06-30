@@ -12,5 +12,6 @@ export default defineConfig({
   ],
   rules: {
     // Add any custom rules here
+    "@typescript-eslint/explicit-function-return-type": "error",
   },
 });
