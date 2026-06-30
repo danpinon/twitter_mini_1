@@ -5,7 +5,8 @@ import { randomUUID } from "node:crypto";
 describe("Follow", () => {
 	describe("When Follow created", () => {
 		it("Then initial values are valid", () => {
-			const followeeId: string = randomUUID(),
+			const id = randomUUID(), 
+                followeeId: string = randomUUID(),
 				followerId: string = randomUUID(),
 				createdAt: Date = new Date();
 

@@ -1,11 +1,17 @@
 export default class Follow {
+    private id: string;
 	constructor(
 		private followeeId: string,
 		private followerId: string,
 		private createdAt: Date,
 	) {
+        this.id = this.getFollowerId() + ":" + this.getFolloweeId()
 		this.validate();
 	}
+
+    public getId(): string {
+        return this.id;
+    }
 
 	public getFolloweeId(): string {
 		return this.followeeId;
@@ -33,7 +39,6 @@ export default class Follow {
 			throw new Error("Created at must be a valid date");
 		}
 	}
-
 	public isFollowerIdValid(): boolean {
 		const followerId = this.followerId.trim();
 
